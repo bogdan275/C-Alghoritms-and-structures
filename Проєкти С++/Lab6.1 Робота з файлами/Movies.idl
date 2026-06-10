@@ -1,0 +1,9 @@
+namespace Lab61
+{
+    [default_interface]
+    runtimeclass Movies : Windows.UI.Xaml.Controls.Page
+    {
+        Movies();
+        Int32 MyProperty;
+    }
+}
